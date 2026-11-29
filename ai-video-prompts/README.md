@@ -66,7 +66,7 @@ ai-video-prompts/
 | 项目 | 类型 | 内容 | 入口 |
 |---|---|---|---|
 | 《嫡女重生：摄政王别来无恙》 | 竖屏 AI 漫剧 | 人物设定、第一集 8 段分镜、锁定模板版、粘贴版 | [projects/dinv-chongsheng](projects/dinv-chongsheng/) |
-| 《改不动的甲方》 | 30s 创意广告（3D） | 角色/场景资产、4 段 TVC、15s 短版、平面 3 组、后期叠字清单 | [projects/gai-budong-de-jiafang](projects/gai-budong-de-jiafang/) |
+| 《改不动的甲方》 | 30s 创意广告（3D 半写实） | 角色/场景资产、4 段 TVC、15s 短版、平面 3 组、后期叠字清单 | [projects/gai-budong-de-jiafang](projects/gai-budong-de-jiafang/) |
 | 兔耳黑裙少女 | 角色资产 | 三视图、定妆照、表情集 | [characters/bunny-girl](characters/bunny-girl/) |
 
 ## 核心原则

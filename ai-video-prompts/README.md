@@ -1,6 +1,6 @@
 # AI 视频提示词库（AI Video Prompt Library）
 
-一套可直接套用的 AI 视频生成提示词工程模板，覆盖**文生视频（Text-to-Video）**与**图生视频（Image-to-Video）**，中文为主、附英文原句，适配 Seedance 2.5、Sora、Veo、Runway、可灵（Kling）、即梦（Jimeng）、Pika、Luma、通义万相 Wan 等主流模型；内置 **AI 漫剧**专题（角色一致性、分镜节奏、Seedance 提示词）。
+一套可直接套用的 AI 影视与漫剧生产知识库：**提示词工程 + 镜头语言 + 剪辑声音 + 工业化流程 + 平台合规**，覆盖文生视频与图生视频，中文为主、附英文术语。适配 Seedance 2.5、可灵 4.0、Veo 3.1、Runway、Luma、Vidu、海螺、通义万相 Wan 等主流模型（Sora 2 已于 2026-09 停服）；内置 **AI 漫剧**与**广告片**两条产线模板。
 
 ## 项目结构
 
@@ -9,12 +9,15 @@ ai-video-prompts/
 ├── README.md                       # 本文件：项目说明与使用指南
 ├── docs/
 │   ├── prompt-structure.md         # 提示词公式、模块拆解、常见错误
-│   ├── camera-movement.md          # 运镜中英词典（20+ 种）
-│   ├── lighting-color.md           # 光线、色彩、质感关键词
-│   ├── model-guide.md              # 各模型差异与适配建议
-│   ├── comic-drama-workflow.md     # AI 漫剧制作流程
-│   ├── ai-video-prompt-playbook.md # 通用工作手册（Agent 必读）
-│   └── seedance-2-5-guide.md       # Seedance 2.5 提示词指南
+│   ├── prompt-engineering.md       # 提示词工程：五层级、锚点、光法、调试协议
+│   ├── camera-movement.md          # 运镜中英词典（速查）
+│   ├── lighting-color.md           # 光线、色彩、质感关键词（速查）
+│   ├── film-ad-language-handbook.md # 影视/广告镜头语言、剪辑、光色、声音、叙事、术语表（500 行）
+│   ├── model-guide.md              # 2026-11 模型能力、参数、提示词适配、选型
+│   ├── manju-industry.md           # AI 漫剧工业化：平台分成、备案审核、成本产能、SOP
+│   ├── comic-drama-workflow.md     # AI 漫剧制作流程（速查）
+│   ├── ai-video-prompt-playbook.md # 通用工作手册（Agent 必读，含知识地图）
+│   └── seedance-2-5-guide.md       # Seedance 2.5 提示词指南（含参数核对）
 ├── prompts/
 │   ├── 01-portrait-narrative.md    # 人像与叙事
 │   ├── 02-nature-landscape.md      # 自然与风景
@@ -28,11 +31,15 @@ ai-video-prompts/
 ├── characters/                     # 角色资产库
 │   └── bunny-girl/                 # 兔耳黑裙少女
 └── templates/
-    ├── prompt-template.md          # 可直接复制的空白模板
-    ├── shot-list-template.md       # 漫剧分镜表模板
-    ├── 漫剧分镜提示词模板-v2.md    # v2 分镜模板（动作起止/运镜四要素/转场/负面/质检）
+    ├── prompt-template.md          # 通用单镜头提示词模板（中英双版）
+    ├── shot-list-template.md       # 分镜表模板（漫剧/短剧/广告通用）
+    ├── 漫剧分镜提示词模板-v3.md    # v3 分镜模板（身份锚定/光源形态/接触阴影/合规/模型裁剪）
+    ├── 漫剧分镜提示词模板-v2.md    # v2（保留，含示例）
+    ├── 广告片分镜模板.md           # 15/30/60s 广告结构 + 合规字段 + A/B 管理
     └── prompt.schema.json          # 结构化提示词的 JSON Schema
 ```
+
+> Agent 用：`.dsh/skills/ai-video-prompts/SKILL.md`（本仓库的知识地图与执行约定，DSH 自动发现）。
 
 ## 快速开始
 
@@ -54,10 +61,17 @@ ai-video-prompts/
 
 面向竖屏 AI 漫剧的工业化提示词与制作流程：
 
-- [docs/comic-drama-workflow.md](docs/comic-drama-workflow.md)：角色一致性、分镜节奏、生成策略；
-- [docs/seedance-2-5-guide.md](docs/seedance-2-5-guide.md)：Seedance 2.5 能力速览、提示词结构、口型与时间戳技巧；
+- [docs/manju-industry.md](docs/manju-industry.md)：平台分成与系数、13 环节流程、备案审核与 AI 标识、成本产能、上线前 12 项自查；
+- [docs/comic-drama-workflow.md](docs/comic-drama-workflow.md)：流程速查与一致性四条铁律；
+- [docs/seedance-2-5-guide.md](docs/seedance-2-5-guide.md)：Seedance 2.5 参数核对、提示词结构、口型与时间戳技巧；
+- [templates/漫剧分镜提示词模板-v3.md](templates/漫剧分镜提示词模板-v3.md)：v3 分镜模板（身份锚定、光源形态、接触阴影、模型裁剪）；
 - [prompts/06-comic-drama-seedance.md](prompts/06-comic-drama-seedance.md)：20 条漫剧场景提示词（雨夜回眸、怒视对峙、觉醒变身、结尾钩子等）；
 - [templates/shot-list-template.md](templates/shot-list-template.md)：分镜表模板与审片检查表。
+
+## 影视 / 广告专题
+
+- [docs/film-ad-language-handbook.md](docs/film-ad-language-handbook.md)：景别焦段、机位角度、构图、运镜、剪辑点、转场、越轴、三点布光、色温、调色、五轨声音、三幕与广告结构、竖屏安全区、120 条术语表；
+- [templates/广告片分镜模板.md](templates/广告片分镜模板.md)：15/30/60 秒结构、分镜表、合规字段、A/B 版本管理、渠道适配。
 
 ## 实战项目
 
@@ -73,26 +87,28 @@ ai-video-prompts/
 
 - **一个镜头只写一个核心动作**，多动作 / 多场景切换会让模型输出混乱；
 - **镜头运动与主体运动别冲突**（例如不要同时写「固定机位」和「跟拍」）；
-- **时长越短越稳**：4–8 秒是大多数模型的最佳区间；
-- **具体优于华丽**：写「侧逆光、35mm、浅景深」比堆砌「绝美、震撼、大师级」有效；
-- **中英各存一份**：英文对多数模型更稳，可灵 / 即梦中文理解更好；
-- **负面提示词**常写：模糊、变形、多余手指、文字水印、低分辨率、闪烁、跳帧。
+- **时长越短越稳**：2–8 秒是大多数模型的最佳区间；
+- **具体优于华丽**：写「侧逆光、35mm、浅景深、屏幕自发光 6500K」比堆砌「绝美、震撼、电影感」有效；
+- **身份用可量化关系写**：肩宽≈头宽 2.2 倍、头身比 1:4.8 + 胡茬/喉结/毛孔；只写「卡通/圆润」必出 Q 版；
+- **光源写形态，材质写具体**：柔光箱 / 屏幕自发光 / 台灯暖边光；缎面 / 精纺羊毛 / 纸纤维；
+- **画面不写字**：弹窗、字幕、尾卡全部后期，另给后期清单；
+- **负面提示词按模型裁剪**：新模型（Seedance/Kling）只有正向约束，负面 ≤3 条；Midjourney 才用 `--no`；
+- **中英各存一份**：英文对 Veo/Sora 更稳，可灵/即梦/万相中文更好。
 
-## 适配模型
+## 适配模型（2026-11）
 
-| 模型 | 提示词偏好 | 中文支持 | 备注 |
-|---|---|---|---|
-| Seedance 2.5（字节） | 自然语言 + 分镜/时间戳结构 | 强 | 30s 原生音视频、多镜头叙事、多模态参考 |
-| Sora 2 | 自然语言长句、可剧本化 | 一般 | 物理一致性强，部分版本带音频 |
-| Veo 3.x | 叙事长句 + 声音描述 | 一般 | 原生音频、镜头语言强 |
-| Runway Gen-4 | 短句 + 关键词 + 参考图 | 弱 | 图生视频、运镜控制是强项 |
-| 可灵 Kling | 中文结构化描述 | 强 | 动作幅度大、运镜模板多 |
-| 即梦 Jimeng | 中文自然描述 | 强 | 国风、动漫风格突出 |
-| Pika | 关键词式 | 弱 | 特效模板丰富 |
-| Luma Ray | 自然语言 | 中 | 角色 / 场景一致性较好 |
-| 通义万相 Wan | 中文描述 | 强 | 开源生态、可本地部署 |
+| 模型 | 单次时长 | 原生音频 | 提示词偏好 | 备注 |
+|---|---|---|---|---|
+| Seedance 2.5（字节） | 4–30s | ✅ | 自然语言 + 时间戳 + `@引用` | 30 图/10 视频/10 音频参考；无负面参数 |
+| 可灵 Kling 4.0 | 3–30s | ✅ 立体声 | 中文长句 + 分段时间 | 4K HDR；15 项参考；多语种口型 |
+| Veo 3.1（Google） | 4/6/8s + Extend | ✅ | 叙事长句 + 时间码 | 3 张参考图；SynthID 水印 |
+| Runway Gen-4.5 | 2–10s | ❌ | 短句 + 关键词 | 720p；纯画面 |
+| Luma Ray3.14 | 4–12s | ❌ | 自然语言 | 1080p HDR/EXR |
+| Vidu Q3 | 1–16s | ✅ | 中文/分镜式 | 动画漫剧向；多人口型 |
+| 海螺 H3 / MiniMax | 2–15s | ✅ | 中文自然语言 | 2K；权重开源 |
+| 通义万相 Wan 3.0 | 2–30s | ✅ | 中文自然语言 | 20 个多模态素材；文档可作参考 |
 
-> 具体时长、分辨率、音频能力以各平台官方文档为准，本表仅用于写作风格的参考。
+> Sora 2 已于 2026-09-24 停服。完整参数、价格、能力边界与「待核实」项见 [docs/model-guide.md](docs/model-guide.md)。
 
 ## 贡献方式
 

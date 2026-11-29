@@ -22,9 +22,15 @@ ai-video-prompts/
 │   ├── 04-scifi-vfx.md             # 科幻与视效
 │   ├── 05-animation-style.md       # 动画与风格化
 │   └── 06-comic-drama-seedance.md  # AI 漫剧（Seedance 2.5）
+├── projects/                       # 实战项目（角色资产 + 分镜 + 粘贴版提示词）
+│   ├── dinv-chongsheng/            # 《嫡女重生：摄政王别来无恙》第一集
+│   └── gai-budong-de-jiafang/      # 广告短片《改不动的甲方》
+├── characters/                     # 角色资产库
+│   └── bunny-girl/                 # 兔耳黑裙少女
 └── templates/
     ├── prompt-template.md          # 可直接复制的空白模板
     ├── shot-list-template.md       # 漫剧分镜表模板
+    ├── 漫剧分镜提示词模板-v2.md    # v2 分镜模板（动作起止/运镜四要素/转场/负面/质检）
     └── prompt.schema.json          # 结构化提示词的 JSON Schema
 ```
 
@@ -52,6 +58,16 @@ ai-video-prompts/
 - [docs/seedance-2-5-guide.md](docs/seedance-2-5-guide.md)：Seedance 2.5 能力速览、提示词结构、口型与时间戳技巧；
 - [prompts/06-comic-drama-seedance.md](prompts/06-comic-drama-seedance.md)：20 条漫剧场景提示词（雨夜回眸、怒视对峙、觉醒变身、结尾钩子等）；
 - [templates/shot-list-template.md](templates/shot-list-template.md)：分镜表模板与审片检查表。
+
+## 实战项目
+
+完整交付物（角色锚点 → 生图资产 → 逐段视频提示词 → 粘贴版 `.md`/`.txt`）：
+
+| 项目 | 类型 | 内容 | 入口 |
+|---|---|---|---|
+| 《嫡女重生：摄政王别来无恙》 | 竖屏 AI 漫剧 | 人物设定、第一集 8 段分镜、锁定模板版、粘贴版 | [projects/dinv-chongsheng](projects/dinv-chongsheng/) |
+| 《改不动的甲方》 | 30s 创意广告 | 角色/场景资产、4 段 TVC、15s 短版、平面 3 组、后期叠字清单 | [projects/gai-budong-de-jiafang](projects/gai-budong-de-jiafang/) |
+| 兔耳黑裙少女 | 角色资产 | 三视图、定妆照、表情集 | [characters/bunny-girl](characters/bunny-girl/) |
 
 ## 核心原则
 

@@ -13,6 +13,7 @@ ai-video-prompts/
 │   ├── lighting-color.md           # 光线、色彩、质感关键词
 │   ├── model-guide.md              # 各模型差异与适配建议
 │   ├── comic-drama-workflow.md     # AI 漫剧制作流程
+│   ├── ai-video-prompt-playbook.md # 通用工作手册（Agent 必读）
 │   └── seedance-2-5-guide.md       # Seedance 2.5 提示词指南
 ├── prompts/
 │   ├── 01-portrait-narrative.md    # 人像与叙事

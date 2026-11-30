@@ -4,7 +4,7 @@
 
 ## 涉及 AI 视频 / 漫剧 / 广告时
 
-1. **先加载技能**：`.dsh/skills/ai-video-prompts/SKILL.md`（含知识地图与执行约定）；
+1. **先加载技能**：`.dsh/skills/ai-video-prompts/SKILL.md`（含知识地图与执行约定）；涉及**具体镜头设计或画风选择**时再加载 `.dsh/skills/cinematic-shot-style/SKILL.md`（景别/角度/焦段/构图/运镜/转场/剪辑/声音 + 46 型风格库 + 可程序化取用的 `assets/catalog.json`）；
 2. **再按任务选文件**：
    - 分镜/整集：`templates/漫剧分镜提示词模板-v3.md` + `docs/ai-video-prompt-playbook.md`
    - 广告片：`templates/广告片分镜模板.md`
@@ -31,6 +31,7 @@
 ## 参考资料
 
 - 技能：`.dsh/skills/ai-video-prompts/SKILL.md`
+- 镜头与风格技能：`.dsh/skills/cinematic-shot-style/SKILL.md`（镜头语言全集、风格库、提示词映射、catalog.json）
 - 方法手册：`ai-video-prompts/docs/ai-video-prompt-playbook.md`
 - 影视/广告语言：`ai-video-prompts/docs/film-ad-language-handbook.md`
 - 漫剧工业：`ai-video-prompts/docs/manju-industry.md`

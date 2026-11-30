@@ -16,6 +16,7 @@ whenToUse: 用户要求写或改 AI 视频提示词、漫剧分镜、广告片�
 | 广告片 15/30/60s | `ai-video-prompts/templates/广告片分镜模板.md` | 分镜表 + 提示词 + 后期文字清单 |
 | 角色 / 场景 / 首帧资产 | `ai-video-prompts/docs/prompt-engineering.md` + `docs/model-guide.md` | 定妆照/三视图/空镜提示词 |
 | 镜头语言、光色、剪辑、声音、叙事 | `ai-video-prompts/docs/film-ad-language-handbook.md` | 判断、修改意见、镜头方案 |
+| 具体镜头设计 / 画风选择（景别/角度/焦段/构图/运镜/转场/剪辑/风格） | 技能 `.dsh/skills/cinematic-shot-style/SKILL.md` | 镜头方案 + 风格六层锚点 + `assets/catalog.json` |
 | 平台规则、分成、备案、审核、成本 | `ai-video-prompts/docs/manju-industry.md` | 选型与投放建议（带「待核实」标注） |
 | 选模型与参数 | `ai-video-prompts/docs/model-guide.md` + `docs/seedance-2-5-guide.md` | 模型组合与参数 |
 | 提示词评审 | `docs/prompt-engineering.md` 的检查表 | 问题清单 + 修改要求 |

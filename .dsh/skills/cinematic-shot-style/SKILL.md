@@ -16,6 +16,7 @@ whenToUse: 用户要求写或改分镜、设计镜头（景别/角度/焦段/构
 | 剪辑点、转场、节奏、镜长、越轴 | `references/shot-grammar.md` §6–§9 |
 | 声音轨道、口型、混音 | `references/shot-grammar.md` §10 |
 | 确定画风 / 统一风格 / 换风格 | `references/style-library.md` |
+| 风格→镜头怎么配 / 镜头→风格怎么配 | `references/shot-style-presets.md`（风格族×镜头参数矩阵、19 条场景预设、反直觉避坑） |
 | 把镜头与风格写进提示词（Seedance / 锁定模板） | `references/prompt-mapping.md` |
 | 程序化取用（脚本、预设、词典） | `assets/catalog.json` |
 | 深层理论、竖屏安全区、叙事结构、平台口径 | 仓库 `ai-video-prompts/docs/film-ad-language-handbook.md` |

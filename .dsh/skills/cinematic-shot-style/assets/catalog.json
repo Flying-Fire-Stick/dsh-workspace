@@ -161,5 +161,26 @@
     "segmentSecMax": 15,
     "speechCharsPerSec": 4.5,
     "safeZoneTikTok": {"top": 240, "bottom": 660, "side": 120}
-  }
+  },
+  "shotStylePresets": [
+    {"id": "period_harbor_handheld", "zh": "年代渔村+手持纪实", "family": "realism", "fit": "赶海生活流、群像街市", "shots": "MS/MCU", "angle": "平视略低", "lens": "35mm 浅景深", "move": "handheld 微晃", "comp": "三分法", "light": "清晨侧逆光5600K", "avoid": "当代高饱和、塑料肌、稳定器"},
+    {"id": "court_night_rembrandt", "zh": "权谋夜审+暗调伦勃朗", "family": "realism", "fit": "对峙、审问、密谋", "shots": "CU/TCU", "angle": "微仰", "lens": "85mm 浅景深", "move": "固定/极缓推", "comp": "三角/框架", "light": "单侧硬光1:6", "avoid": "平光、霓虹、柔光箱满脸"},
+    {"id": "flashback_retro_film", "zh": "回忆前史+复古胶片", "family": "realism", "fit": "闪回、片头、旁白", "shots": "LS/MS", "angle": "平视", "lens": "35–50mm", "move": "gentle handheld", "comp": "三分法", "light": "暖黄昏光", "avoid": "4K锐利、数码感、HDR过曝"},
+    {"id": "rainy_noir", "zh": "都市雨夜+黑色电影", "family": "realism", "fit": "悬疑、追凶、密会", "shots": "MS/CU", "angle": "低角", "lens": "50–85mm", "move": "固定/极缓推", "comp": "框架/对称", "light": "硬顶光+湿地反射", "avoid": "亮背景、柔光、彩色满屏"},
+    {"id": "product_commercial", "zh": "产品发布+商业广告", "family": "realism", "fit": "15/30s广告、定妆", "shots": "产品特写/转台", "angle": "平视", "lens": "85–135mm 微距", "move": "转台/缓移", "comp": "中心", "light": "柔光箱+轮廓光", "avoid": "手持、杂背景、反光失控"},
+    {"id": "brand_fashion", "zh": "品牌人物志+时尚大片", "family": "realism", "fit": "单人海报、封面", "shots": "单人FS/MS", "angle": "平视", "lens": "85mm", "move": "固定", "comp": "中心对称", "light": "单硬光、单色板", "avoid": "群戏、走位、多色"},
+    {"id": "modern_ugc", "zh": "现代番外+手机UGC", "family": "realism", "fit": "伪记录、现代支线", "shots": "MCU", "angle": "平视自拍高", "lens": "24–28mm", "move": "手持微晃", "comp": "三分法", "light": "环境光漂移", "avoid": "稳定器、精修、完美构图"},
+    {"id": "manju_cel", "zh": "漫剧正片+日式赛璐璐", "family": "2d", "fit": "竖屏漫剧主力", "shots": "MS/MCU", "angle": "平视微仰", "lens": "不写焦段", "move": "图层推移+有限动画", "comp": "三分/中心", "light": "平光+硬双色阴影", "avoid": "3D渲染、照片写实、景深虚化"},
+    {"id": "intro_ink", "zh": "片头梦境+水墨", "family": "2d", "fit": "片头、寓言、回忆", "shots": "LS/留白", "angle": "平视", "lens": "不写焦段", "move": "缓慢横移/叠化", "comp": "留白", "light": "亮底墨色", "avoid": "夜戏、强发光、写实毛孔"},
+    {"id": "child_watercolor", "zh": "童年抒情+水彩", "family": "2d", "fit": "抒情段、番外", "shots": "MCU/LS", "angle": "平视", "lens": "不写焦段", "move": "轻缓视差", "comp": "三分/留白", "light": "柔光", "avoid": "硬边、写实、夜景"},
+    {"id": "sweet_3dfilm", "zh": "甜宠番外+3D动画电影", "family": "3d", "fit": "合家欢、甜宠", "shots": "MS/MCU", "angle": "平视", "lens": "柔和景深", "move": "轻快跟拍", "comp": "三分", "light": "柔GI", "avoid": "Q版、大头娃娃、搪胶、盲盒"},
+    {"id": "game_cel3d", "zh": "游戏感古风+三渲二", "family": "3d", "fit": "番外、概念片", "shots": "MS/FS", "angle": "微仰", "lens": "不写皮肤", "move": "环绕/推进", "comp": "中心", "light": "扁平光+描边", "avoid": "写实皮肤、毛孔"},
+    {"id": "comedy_clay", "zh": "喜剧寓言+黏土定格", "family": "stopmotion", "fit": "番外、广告", "shots": "MS/FS", "angle": "平视", "lens": "不写浅景深", "move": "定格卡顿", "comp": "三分", "light": "实体暖光", "avoid": "细腻面部、流体布料"},
+    {"id": "xianxia_guofeng", "zh": "仙侠梦境+国风幻想", "family": "stylized", "fit": "仙侠、幻境、片头", "shots": "LS/FS", "angle": "仰拍/升降", "lens": "24–35mm", "move": "缓慢crane/orbit", "comp": "留白/对称", "light": "动机神光", "avoid": "现代霓虹、高饱和、塑料皮肤"},
+    {"id": "night_cyberpunk", "zh": "都市夜街+赛博朋克", "family": "stylized", "fit": "科幻、夜街、MV", "shots": "MCU/CU", "angle": "平视/低角", "lens": "24–35mm", "move": "快速横移/手持", "comp": "对角线/框架", "light": "青品霓虹+湿地反射", "avoid": "日光、古装、田园"},
+    {"id": "climax_oil", "zh": "权谋高潮+古典油画", "family": "artmovement", "fit": "高潮、肖像、梦境", "shots": "CU/TCU", "angle": "微仰", "lens": "85mm", "move": "缓推", "comp": "三角/中心", "light": "单侧暖光chiaroscuro", "avoid": "平光、高饱和、照片感"},
+    {"id": "myth_baroque", "zh": "神话宫廷+巴洛克", "family": "artmovement", "fit": "仪式、群戏、权力", "shots": "FS/群像", "angle": "仰拍/鸟瞰", "lens": "35–50mm", "move": "环绕/升降", "comp": "对角线", "light": "强明暗对照", "avoid": "竖屏暗部糊、平光"},
+    {"id": "psyche_expressionism", "zh": "心理崩溃+表现主义", "family": "artmovement", "fit": "幻觉、极端情绪", "shots": "CU/ECU", "angle": "荷兰角", "lens": "50–85mm", "move": "手持/甩镜", "comp": "倾斜", "light": "非自然色", "avoid": "写实正剧、平静叙事"},
+    {"id": "zen_minimal", "zh": "禅意留白+极简主义", "family": "artmovement", "fit": "抒情、片尾、广告", "shots": "LS/留白", "angle": "平视", "lens": "35–50mm", "move": "固定/极缓", "comp": "留白", "light": "均匀柔光", "avoid": "信息过载、多主体、快剪"}
+  ]
 }

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Trae 插件工具",
+    "description": "接入本机 Trae CN 已安装插件自带的本地 MCP 服务，把 MeituHub 影像创作、一键部署卡片等工具提供给 DSH。",
+    "detail": "docs/DETAIL.md"
+  }
+}

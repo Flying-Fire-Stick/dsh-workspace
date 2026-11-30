@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Trae plugin tools",
+    "description": "Bridges the local MCP servers shipped with installed Trae CN plugins (MeituHub media tools, deployment card) into DSH.",
+    "detail": "docs/DETAIL.md"
+  }
+}

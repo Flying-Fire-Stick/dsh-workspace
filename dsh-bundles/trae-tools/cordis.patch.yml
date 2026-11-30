@@ -1,0 +1,32 @@
+# 把本机 Trae CN 已安装插件自带的「本地 stdio MCP 服务」接入 DSH。
+# Trae 的插件目录结构与版本号由 launch.mjs 在运行时解析，这里只写插件名。
+- insert:
+    - id: trae-tools-meitu
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: trae-meitu
+        transport: stdio
+        command: !!js process.env.ComSpec
+        args:
+          - /d
+          - /c
+          - !!js '(process.env.DSH_PROFILE_DIR || (process.env.USERPROFILE + "\\.dsh\\profiles\\desktop")) + "\\node_modules\\@local\\trae-tools-mcp\\launch.cmd"'
+          - meitu-local-mcp
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 180000
+
+    - id: trae-tools-deploy
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: trae-deploy
+        transport: stdio
+        command: !!js process.env.ComSpec
+        args:
+          - /d
+          - /c
+          - !!js '(process.env.DSH_PROFILE_DIR || (process.env.USERPROFILE + "\\.dsh\\profiles\\desktop")) + "\\node_modules\\@local\\trae-tools-mcp\\launch.cmd"'
+          - deployment
+        failOnStartupError: false
+        startupTimeoutMs: 30000
+        toolCallTimeoutMs: 120000

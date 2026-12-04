@@ -29,7 +29,8 @@ ai-video-prompts/
 │   ├── dinv-chongsheng/            # 《嫡女重生：摄政王别来无恙》第一集
 │   └── gai-budong-de-jiafang/      # 广告短片《改不动的甲方》
 ├── characters/                     # 角色资产库
-│   └── bunny-girl/                 # 兔耳黑裙少女
+│   ├── bunny-girl/                 # 兔耳黑裙少女
+│   └── north-america/              # 北美人物资产（4 角色 + 4 场景 + 道具 + 视频示例）
 └── templates/
     ├── prompt-template.md          # 通用单镜头提示词模板（中英双版）
     ├── shot-list-template.md       # 分镜表模板（漫剧/短剧/广告通用）
@@ -82,6 +83,7 @@ ai-video-prompts/
 | 《嫡女重生：摄政王别来无恙》 | 竖屏 AI 漫剧 | 人物设定、第一集 8 段分镜、锁定模板版、粘贴版 | [projects/dinv-chongsheng](projects/dinv-chongsheng/) |
 | 《改不动的甲方》 | 30s 创意广告（3D 半写实） | 角色/场景资产、4 段 TVC、15s 短版、平面 3 组、后期叠字清单 | [projects/gai-budong-de-jiafang](projects/gai-budong-de-jiafang/) |
 | 兔耳黑裙少女 | 角色资产 | 三视图、定妆照、表情集 | [characters/bunny-girl](characters/bunny-girl/) |
+| 北美人物资产 | 角色 + 场景资产（面向北美市场） | C1–C4 锚点/三视图/定妆照/表情集、S1–S4 场景、P1–P3 道具、2 段视频示例、北美专属负面 | [characters/north-america](characters/north-america/) |
 
 ## 核心原则
 

@@ -84,6 +84,7 @@ ai-video-prompts/
 | 《改不动的甲方》 | 30s 创意广告（3D 半写实） | 角色/场景资产、4 段 TVC、15s 短版、平面 3 组、后期叠字清单 | [projects/gai-budong-de-jiafang](projects/gai-budong-de-jiafang/) |
 | 兔耳黑裙少女 | 角色资产 | 三视图、定妆照、表情集 | [characters/bunny-girl](characters/bunny-girl/) |
 | 北美人物资产 | 角色 + 场景资产（面向北美市场） | C1–C4 锚点/三视图/定妆照/表情集、S1–S4 场景、P1–P3 道具、2 段视频示例、北美专属负面 | [characters/north-america](characters/north-america/) |
+| 《她不是唯一宋太太》第三季 31–70 集 | 竖屏都市短剧 | 40 集 / 142 段 / 655 切；角色 C1–C14 锚点、S1–S20 场景、分集提示词、合并粘贴版 | [projects/songtaitai-s3](projects/songtaitai-s3/) |
 
 ## 核心原则
 
